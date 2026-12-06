@@ -1,31 +1,43 @@
-Applied AI Solutions for Business and Technology<br>
-Raghava Valasala<br>
-Southwest Baptist University | SBU Worldwide Campus<br>
-AI for Business — Machine Learning Portfolio<br>
-About This Portfolio<br>
-This portfolio brings together my seven course projects covering machine learning foundations, classification, support vector machines, decision trees, dimensionality reduction, artificial neural networks, and natural language processing. The projects include Python notebooks completed in Google Colab and a Word report from Module 1. They show how I approached datasets, applied algorithms, evaluated results, and documented what I learned.<br>
-Reflection<br>
-What I learned: Across the modules, I learned that building a machine learning model involves more than choosing an algorithm. I practiced understanding the dataset, preparing the inputs, training models, and evaluating their performance on data they have not seen before. The classification, SVM, and decision tree assignments helped me compare different prediction methods. Dimensionality reduction showed me ways to simplify datasets, while the neural network and NLP projects introduced me to Keras and working with text data.<br>
-Skills I developed: I became more comfortable using Python and Google Colab for data preprocessing, feature selection, train/test splitting, model tuning, and visualization. I learned to interpret metrics such as accuracy, precision, recall, F1-score, confusion matrices, and RMSE. I also practiced working with text representations such as Bag-of-Words and TF-IDF and interpreting training and validation graphs.<br>
-Real-world applications: I work in network engineering, where troubleshooting involves device logs, interface status, alerts, and connectivity data. I would like to apply these machine learning skills to analyze historical incidents, detect unusual network behavior, and help prioritize recurring issues. NLP could also be useful for grouping incident tickets by description. These projects give me a practical foundation for exploring such ideas while recognizing the importance of data quality and careful model evaluation.<br>
-AI Statement<br>
-I used generative AI tools, including ChatGPT, to support my learning throughout this course. They helped me understand machine learning concepts, interpret unfamiliar Python and Keras code, troubleshoot some notebook errors, plan visualizations, and improve the clarity of my explanations. I also used AI assistance to organize this portfolio README. I treated AI-generated suggestions as material to review rather than assuming every result was correct; the notebooks should be run and checked in Google Colab before their outputs are relied upon.<br>
-Projects Completed in This Course<br>
-Project 1 Chapter 1: Machine Learning Review — Word report on an end-to-end machine learning workflow using California housing data, model comparisons, cross-validation, and tuning. The submitted report discusses the Chapter 2 end-to-end notebook.<br>
-Open Project 1 — Machine Learning Review (Word Document)<br>
-Project 2 Chapter 3: Classification — Exploring supervised classification and model evaluation.<br>
-Open Project 2 — Classification Notebook<br>
-Project 3 Chapter 5: Support Vector Machines — Learning about margins, decision boundaries, and kernels.<br>
-Open Project 3 — SVM Notebook<br>
-Project 4 Chapter 6: Decision Trees — Building and visualizing interpretable rule-based models.<br>
-Open Project 4 — Decision Trees Notebook<br>
-Project 5 Chapter 8: Dimensionality Reduction — Exploring techniques to reduce feature complexity and visualize data.<br>
-Open Project 5 — Dimensionality Reduction Notebook<br>
-Project 6 Chapter 10: Artificial Neural Networks — Working with Keras models, training, evaluation, and network visualization.<br>
-Open Project 6 — ANN Notebook<br>
-Project 7 Chapter 16: Natural Language Processing — Preprocessing SMS messages and classifying messages as ham or spam.<br>
-Open Project 7 — NLP Notebook<br>
-Link to the Project Notebooks<br>
-View the Complete AI_For_Business Google Drive Portfolio<br>
-Notes for Reviewers<br>
-The notebooks were prepared as course projects using Google Colab. Some require package installations or online datasets, so please run the setup cells before reproducing results. Access to the Drive folder and individual files must be set to “Anyone with the link — Viewer” for external reviewers.<br>
+
+# Applied AI Solutions for Business and Technology<br>
+
+**Name:** Raghava Valasala<br>
+**University:** Southwest Baptist University<br>
+**Course:** Applied AI Solutions for Business and Technology<br>
+
+## Introduction<br>
+
+This portfolio contains seven projects I completed as part of my Applied AI Solutions for Business and Technology course. These projects helped me understand different machine learning algorithms and how they can be applied to real-world problems. I used Python, Google Colab, Scikit-learn, TensorFlow, and Keras to complete the programming assignments.<br>
+
+## Reflection<br>
+
+Throughout this course, I learned how machine learning models are developed, trained, and evaluated. I gained practical knowledge of classification, support vector machines, decision trees, dimensionality reduction, artificial neural networks, and natural language processing.<br>
+
+One important lesson I learned is that preparing data correctly is just as important as selecting a machine learning algorithm. I also learned how to evaluate models using accuracy, precision, recall, F1-score, and confusion matrices. These methods help determine whether a model can make reliable predictions.<br>
+
+I developed skills in data preprocessing, model training, hyperparameter tuning, data visualization, and interpreting results. Working on different assignments also improved my Python programming and problem-solving skills.<br>
+
+I currently work in network engineering, where troubleshooting connectivity issues and analyzing network performance are important parts of my job. I plan to apply my machine learning knowledge to analyze network logs, identify unusual behavior, predict potential failures, and improve incident management. These projects gave me a foundation for exploring AI solutions in my professional career.<br>
+
+## Generative AI Statement<br>
+
+I used ChatGPT and other AI tools as learning resources throughout this course. AI helped me understand difficult machine learning concepts, explain Python code, troubleshoot programming errors, and create visualizations. I also used AI assistance to organize my assignment explanations and prepare this portfolio. I reviewed the suggestions and compared them with the course requirements to improve my understanding. These tools helped me learn new concepts and approach programming problems more effectively.<br>
+
+## Projects Completed in This Course<br>
+**Project 1 - Chapter 1: Machine Learning Review**<br>
+**Project 2 - Chapter 3: Classification**<br>
+**Project 3 - Chapter 5: Support Vector Machines**<br>
+**Project 4 - Chapter 6: Decision Trees**<br>
+**Project 5 - Chapter 8: Dimensionality Reduction**<br>
+**Project 6 - Chapter 10: Artificial Neural Networks**<br>
+**Project 7 - Chapter 16: Natural Language Processing**<br>
+
+## Link to Project Notebooks<br>
+
+All seven projects are available in my Google Drive portfolio folder.<br>
+
+[View Complete Google Drive Portfolio](https://drive.google.com/drive/folders/1JmRPAz-k284r_6dwTnu4-eUO0WpNgNUt?usp=sharing)<br>
+
+## Conclusion<br>
+
+This course helped me build a better understanding of artificial intelligence and machine learning. I plan to continue improving my skills and applying what I learned to practical problems in business and technology.<br>
